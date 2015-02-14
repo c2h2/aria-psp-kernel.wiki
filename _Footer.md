@@ -1,6 +1,7 @@
 emmc performance tunning
 
 24MHz max clock(bonnie++ results):
+<pre>
 ubuntu@arm:~$ bonnie++ -d /a
 Writing a byte at a time...done
 Writing intelligently...done
@@ -25,6 +26,7 @@ arm                 -Create-- --Read--- -Delete-- -Create-- --Read--- -Delete--
                  16  5129  33 +++++ +++  6700  27  5252  33 +++++ +++  6569  28
 Latency             10985us    2075us    4088us    2349us     122us    3417us
 1.97,1.97,arm,1,1423880389,496M,,157,95,6385,2,4917,3,715,98,26111,12,945.0,43,16,,,,,5129,33,+++++,+++,6700,27,5252,33,+++++,+++,6569,28,56885us,1395ms,813ms,50141us,3783us,394ms,10985us,2075us,4088us,2349us,122us,3417us
+</pre>
 
 
 
